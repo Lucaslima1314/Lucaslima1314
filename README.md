@@ -12,7 +12,7 @@
 ---
 
 > **Nota:** esta é a minha conta **nova** no GitHub.  
-> A conta antiga ([@LucasRafa13](https://github.com/LucasRafa13)) ficou inacessível após a perda da senha — o histórico e o perfil antigo estão em [LucasRafa13/LucasRafa13](https://github.com/LucasRafa13/LucasRafa13).
+> A conta antiga ([@LucasRafa13](https://github.com/LucasRafa13)) ficou inacessível após a perda da senha — o histórico e o perfil antigo estão em [LucasRafa13](https://github.com/LucasRafa13).
 
 ---
 
@@ -87,7 +87,7 @@ Se o assunto for código, produto ou um desafio novo: **bora conversar**.
 
 Estou sempre aberto para discutir tecnologia, projetos e oportunidades.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-rafael-araujo-lima/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](#)
 [![GitHub antigo](https://img.shields.io/badge/Conta%20antiga-LucasRafa13-6e7681?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LucasRafa13)
 
