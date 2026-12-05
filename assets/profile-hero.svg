@@ -1,0 +1,91 @@
+<svg width="1200" height="460" viewBox="0 0 1200 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="70" y1="20" x2="1130" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10131B"/>
+      <stop offset="0.62" stop-color="#151923"/>
+      <stop offset="1" stop-color="#20202F"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="82" y1="180" x2="637" y2="287" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9FF79"/>
+      <stop offset="1" stop-color="#9CE9C2"/>
+    </linearGradient>
+    <linearGradient id="line" x1="804" y1="347" x2="1070" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C3F77A"/>
+      <stop offset="0.52" stop-color="#8CCBFF"/>
+      <stop offset="1" stop-color="#C2A0FF"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1032 84) rotate(129.1) scale(393 368)">
+      <stop stop-color="#A08CFF" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#A08CFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" stroke="#D9E2FF" stroke-opacity="0.055"/>
+    </pattern>
+    <filter id="shadow" x="681" y="53" width="480" height="354" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feGaussianBlur in="BackgroundImageFix" stdDeviation="16"/>
+      <feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="16"/>
+      <feColorMatrix values="0 0 0 0 0.02 0 0 0 0 0.02 0 0 0 0 0.06 0 0 0 0.42 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect2_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect2_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="460" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="460" rx="28" fill="url(#grid)"/>
+  <rect width="1200" height="460" rx="28" fill="url(#aura)"/>
+
+  <path d="M0 411C180 371 320 453 493 402C603 370 666 367 746 396V460H0V411Z" fill="#090B10" fill-opacity="0.46"/>
+  <path d="M0 410C174 370 310 444 483 398" stroke="#D9FF79" stroke-opacity="0.17"/>
+
+  <text x="72" y="72" fill="#B1B2C1" font-family="monospace" font-size="13" letter-spacing="3.4">LUCAS LIMA  /  ENGINEERING IN THE FIELD</text>
+  <circle cx="76" cy="111" r="4" fill="#D9FF79"/>
+  <text x="90" y="116" fill="#DBDCE7" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="1.5">FDE @ ATENTO</text>
+  <path d="M222 111H254" stroke="#666A7A"/>
+  <text x="269" y="116" fill="#DBDCE7" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="1.5">7+ YEARS</text>
+
+  <text x="68" y="216" fill="#F6F5F2" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" letter-spacing="-2.8">Do contexto</text>
+  <text x="68" y="291" fill="url(#lime)" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" letter-spacing="-2.8">ao que funciona.</text>
+  <text x="72" y="337" fill="#B8BAC8" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1.2">PRODUTO  ·  ENGENHARIA  ·  IA</text>
+
+  <g filter="url(#shadow)">
+    <rect x="710" y="72" width="416" height="314" rx="19" fill="#191D28" fill-opacity="0.94" stroke="#FFFFFF" stroke-opacity="0.13"/>
+    <rect x="711" y="73" width="414" height="38" rx="18" fill="#FFFFFF" fill-opacity="0.035"/>
+    <circle cx="733" cy="92" r="4" fill="#FF786F"/>
+    <circle cx="748" cy="92" r="4" fill="#E7BF70"/>
+    <circle cx="763" cy="92" r="4" fill="#9FE6A8"/>
+    <text x="786" y="96" fill="#ADB1C2" font-family="monospace" font-size="11" letter-spacing="1.7">FIELD NOTES  /  001</text>
+    <rect x="1042" y="83" width="62" height="18" rx="9" fill="#D9FF79" fill-opacity="0.12"/>
+    <circle cx="1053" cy="92" r="3" fill="#D9FF79"/>
+    <text x="1061" y="96" fill="#D9FF79" font-family="monospace" font-size="9" letter-spacing="1">LIVE</text>
+
+    <text x="742" y="145" fill="#777D90" font-family="monospace" font-size="10" letter-spacing="2">FROM HUMAN CONTEXT TO SHIPPED SOFTWARE</text>
+
+    <path d="M765 187V301" stroke="url(#line)" stroke-width="2" stroke-dasharray="4 6"/>
+    <circle cx="765" cy="186" r="7" fill="#D9FF79"/>
+    <circle cx="765" cy="243" r="7" fill="#8CCBFF"/>
+    <circle cx="765" cy="300" r="7" fill="#C2A0FF"/>
+
+    <rect x="786" y="167" width="308" height="39" rx="9" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <text x="803" y="184" fill="#C9CCDA" font-family="monospace" font-size="9" letter-spacing="1.5">01 / LISTEN</text>
+    <text x="803" y="198" fill="#F1F1F5" font-family="Arial, Helvetica, sans-serif" font-size="13">Entender o que importa</text>
+    <path d="M1076 184L1080 188L1087 180" stroke="#D9FF79" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="786" y="224" width="308" height="39" rx="9" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <text x="803" y="241" fill="#C9CCDA" font-family="monospace" font-size="9" letter-spacing="1.5">02 / SHAPE</text>
+    <text x="803" y="255" fill="#F1F1F5" font-family="Arial, Helvetica, sans-serif" font-size="13">Desenhar uma boa resposta</text>
+    <path d="M1076 241L1080 245L1087 237" stroke="#8CCBFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="786" y="281" width="308" height="39" rx="9" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <text x="803" y="298" fill="#C9CCDA" font-family="monospace" font-size="9" letter-spacing="1.5">03 / SHIP + LEARN</text>
+    <text x="803" y="312" fill="#F1F1F5" font-family="Arial, Helvetica, sans-serif" font-size="13">Levar a solução ao mundo real</text>
+    <path d="M1076 298L1080 302L1087 294" stroke="#C2A0FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="742" y="354" fill="#777D90" font-family="monospace" font-size="9" letter-spacing="1.2">ENGINEERING WITH CONTEXT</text>
+    <path d="M1016 350H1094" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <path d="M1016 350H1072" stroke="url(#line)" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="458" rx="27" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="2"/>
+</svg>
