@@ -54,6 +54,7 @@ Também aplico **LLMs e RAG** quando resolvem necessidades concretas — como em
     </td>
   </tr>
 </table>
+
 ### 03 &nbsp; / &nbsp; UI/UX como parte da engenharia
 
 Para mim, uma boa interface faz o próximo passo parecer óbvio. Por isso, presto atenção em:
