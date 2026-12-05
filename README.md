@@ -81,12 +81,10 @@ Para mim, uma boa interface faz o próximo passo parecer óbvio. Por isso, prest
 
 ### 04 &nbsp; / &nbsp; Movimento
 
-Contribuições viram pixels; pixels viram uma pequena partida de Snake. A animação abaixo preserva a trilha do meu perfil anterior, **[@LucasRafa13](https://github.com/LucasRafa13)**.
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucasRafa13/LucasRafa13/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LucasRafa13/LucasRafa13/output/github-contribution-grid-snake.svg" />
-  <img alt="Snake animada percorrendo o histórico de contribuições de Lucas Lima" src="https://raw.githubusercontent.com/LucasRafa13/LucasRafa13/output/github-contribution-grid-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lucaslima1314/Lucaslima1314/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lucaslima1314/Lucaslima1314/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake animada percorrendo o histórico de contribuições de Lucaslima1314" src="https://raw.githubusercontent.com/Lucaslima1314/Lucaslima1314/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 
 ---
