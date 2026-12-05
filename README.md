@@ -1,128 +1,90 @@
 <div align="center">
 
-```
-┌─────────────────────────────────────────┐
-│  lucaslima1314  ·  profile  ·  v2.0     │
-│  status: online · mode: building        │
-└─────────────────────────────────────────┘
-```
+<img src="./assets/profile-hero.svg" alt="Lucas Lima. Do contexto ao que funciona. Forward Deployed Engineer, produto, software e inteligência artificial." width="100%" />
 
-# Lucas Lima
+<br />
 
-**Full Stack Developer** — do pixel ao banco de dados.
+<strong>FORWARD DEPLOYED ENGINEER @ ATENTO &nbsp;·&nbsp; 7+ ANOS &nbsp;·&nbsp; SOFTWARE COM IA</strong>
 
-[![GitHub](https://img.shields.io/badge/Lucaslima1314-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Lucaslima1314)
-[![v2.0](https://img.shields.io/badge/release-v2.0%20fresh%20start-2ea44f?style=flat-square)](https://github.com/Lucaslima1314)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-rafael-araujo-lima/)
+Trabalho entre cliente, produto e engenharia para transformar problemas reais em software que chega à produção.
+
+<a href="https://www.linkedin.com/in/lucas-rafael-araujo-lima/">LinkedIn</a> &nbsp; / &nbsp; <a href="https://full-portfolio-two.vercel.app/">Portfólio</a> &nbsp; / &nbsp; <a href="https://github.com/Lucaslima1314">GitHub</a> &nbsp; / &nbsp; <a href="https://github.com/LucasRafa13">Projetos anteriores</a>
 
 </div>
 
 ---
 
-```diff
-- account: @LucasRafa13   (senha perdida · arquivada)
-+ account: @Lucaslima1314 (conta ativa · aqui estamos)
-```
+### 01 &nbsp; / &nbsp; O meu trabalho
 
-A conta antiga ficou inacessível. O histórico ainda vive em [LucasRafa13](https://github.com/LucasRafa13) — este perfil é o **reboot**.
+Sou **Lucas Lima**, engenheiro de software com mais de **7 anos de experiência** em consultorias e produtos digitais. Hoje, na **Atento**, atuo como **Forward Deployed Engineer (FDE)**: entendo o contexto de quem usa, traduzo necessidades em decisões de produto e construo soluções junto aos times envolvidos.
 
----
+Uso IA como parte do meu processo de engenharia — da exploração à implementação — com o objetivo de entregar mais rápido sem perder clareza, qualidade ou cuidado com a experiência.
 
-## `whoami`
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>01 &nbsp; ENQUADRAR</strong><br /><br />
+      Escutar o problema, encontrar o que importa e alinhar a solução com a realidade de quem vai usá-la.
+    </td>
+    <td width="33%" valign="top">
+      <strong>02 &nbsp; CONSTRUIR</strong><br /><br />
+      Ir do fluxo e da interface às integrações, APIs e dados. Escolher a tecnologia a serviço do produto.
+    </td>
+    <td width="33%" valign="top">
+      <strong>03 &nbsp; APRENDER</strong><br /><br />
+      Levar a solução para produção, observar o uso e iterar com feedback real.
+    </td>
+  </tr>
+</table>
 
-```ts
-// lucas.ts — v2.0 (fresh start)
+### 02 &nbsp; / &nbsp; Como penso UI e UX
 
-type Domain = "web" | "mobile" | "backend" | "product";
+Para mim, uma boa interface faz o próximo passo parecer óbvio. Por isso, presto atenção em:
 
-interface Dev {
-  name: "Lucas Lima";
-  vibe: "curiosidade > conforto";
-  ship: (...ideas: string[]) => Promise<Product>;
-}
+- **Hierarquia visual** que guia a atenção e reduz esforço para decidir.
+- **Estados completos** — carregamento, vazio, erro e sucesso fazem parte da experiência.
+- **Consistência** entre componentes, linguagem, espaçamento e comportamento.
+- **Contexto real de uso**: o desenho precisa funcionar para as pessoas, os dados e o ambiente que o produto atende.
 
-const me: Dev = {
-  name: "Lucas Lima",
-  vibe: "curiosidade > conforto",
-  async ship(...ideas) {
-    return build({
-      ideas,
-      stack: ["JavaScript", "TypeScript", "React", "Node.js", "Python"],
-    });
-  },
-};
+### 03 &nbsp; / &nbsp; Ferramentas
 
-await me.ship(
-  "interfaces limpas",
-  "APIs sólidas",
-  "experiências que fluem",
-);
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>INTERFACES</strong><br />
+      TypeScript · JavaScript · React · Next.js · Tailwind CSS · SCSS · React Native
+    </td>
+    <td width="50%" valign="top">
+      <strong>APLICAÇÕES E SERVIÇOS</strong><br />
+      Node.js · Express · NestJS · Python · PostgreSQL · MongoDB · MySQL
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>PLATAFORMA</strong><br />
+      Docker · Linux · Git · GitHub
+    </td>
+    <td width="50%" valign="top">
+      <strong>FORMA DE CONSTRUIR</strong><br />
+      Engenharia full-stack · IA aplicada ao desenvolvimento · colaboração com produto e cliente
+    </td>
+  </tr>
+</table>
 
-// → Full Stack em modo contínuo.
-// → Sempre aprendendo. Sempre construindo.
-```
+### 04 &nbsp; / &nbsp; Experiência
 
-Transformo ideias em produto. Se o assunto for código, produto ou um desafio novo — **bora**.
-
----
-
-## `stack.install()`
-
-### frontend/
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-### backend/
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-### mobile/
-
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-
-### tools/
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
----
-
-## `connect()`
-
-```ts
-open({
-  linkedin: "lucas-rafael-araujo-lima",
-  github: "Lucaslima1314",
-  legacy: "LucasRafa13", // read-only memories
-});
-```
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-rafael-araujo-lima/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lucaslima1314)
-[![Legacy](https://img.shields.io/badge/Legacy-LucasRafa13-6e7681?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LucasRafa13)
+**Atento** &nbsp;·&nbsp; Forward Deployed Engineer<br />
+**Consultorias** &nbsp;·&nbsp; projetos em diferentes clientes, equipes e contextos de negócio<br />
+**7+ anos** &nbsp;·&nbsp; desenvolvimento de interfaces, aplicações e serviços em produção
 
 ---
 
 <div align="center">
 
-```
-// end of file — thanks for stopping by ✌
-```
+**Problemas reais. Boas interfaces. Software que funciona no mundo real.**
+
+<a href="https://www.linkedin.com/in/lucas-rafael-araujo-lima/">Vamos conversar ↗</a>
+
+<sub>Construído com intenção · Lucas Lima · Cuiabá, Brasil</sub>
 
 </div>
